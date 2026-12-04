@@ -1,178 +1,113 @@
-<h1 align="center">Hi, I'm Nader Mahbub Khan 👋</h1>
+<div align="center">
 
-<h3 align="center">
-  Senior Software Engineer | PHP, Laravel, C++, React & Systems Engineering
-</h3>
+<table width="100%">
+<tr>
+<td width="64%" valign="middle">
+<p><sub>RECRUITER SIGNAL BRIEF · nadermkhan</sub></p>
+<h1>Nader Mahbub Khan</h1>
+<h2>Backend or systems engineer</h2>
+<p>Student</p>
+<p><strong>● Building and sharing work in public</strong></p>
+<p><sub>Based in Naogaon, Rajshahi, Bangladesh</sub></p>
+<p><a href="https://github.com/nadermkhan">GitHub</a></p>
+</td>
+<td width="36%" valign="middle" align="center">
+<img src="https://avatars.githubusercontent.com/u/121413309?u=e0bb7ea663a02a4afae10e6b3d4e89b49c9c57bb&amp;v=4" width="180" alt="Nader Mahbub Khan GitHub avatar" />
+</td>
+</tr>
+</table>
+</div>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=nadermkhan&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile views" />
-</p>
+<h2>What teams can evaluate quickly</h2>
 
-<p align="center">
-  <a href="https://github.com/ryo-ma/github-profile-trophy">
-    <img src="https://github-profile-trophy.vercel.app/?username=nadermkhan&theme=flat&margin-w=10&margin-h=10" alt="GitHub trophies" />
-  </a>
-</p>
+<table width="100%">
+<tr>
+<td width="33%" valign="top"><h3>Role fit</h3><p>Backend or systems engineer · C++ · Java · Rust</p></td>
+<td width="33%" valign="top"><h3>Public proof</h3><p>64 repositories · 25 stars</p></td>
+<td width="33%" valign="top"><h3>Momentum</h3><p>645 contributions · 58 active days</p></td>
+</tr>
+</table>
 
----
+<p><sub>Student</sub></p>
 
-## 👨‍💻 About Me
+<h2>Proof at a glance</h2>
 
-I am a software engineer from Bangladesh with 8+ years of experience building robust, scalable, and maintainable software solutions. My core expertise lies in **PHP, Laravel, C++, web application architecture, backend engineering, and systems-level development**.
-
-I focus on writing clean, readable, and well-structured code with strong attention to architecture, naming conventions, maintainability, and long-term scalability.
-
-- 🔭 Currently building modern web applications using **Laravel, React, Inertia.js, and Vite**
-- ⚙️ Developing **C++ system-level CLI utilities** and custom parser engines
-- 🌱 Exploring **AI model fine-tuning**, advanced systems architecture, and algorithm optimization
-- 👯 Open to collaboration on **Laravel architecture, React integrations, backend systems, and C++ tooling**
-- 💡 Passionate about clean OOP design, scalable APIs, and enterprise-grade software development
-- 📫 Reach me at: **[muhammadnadermahbubkhan@gmail.com](mailto:muhammadnadermahbubkhan@gmail.com)**
-- ⚡ Fun fact: I am a veteran programmer who still does not hate the light theme in VS Code
-
----
-
-## 🤝 Connect With Me
-
-<p align="left">
-  <a href="https://instagram.com/nadermkhan_" target="_blank">
-    <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="Instagram" height="32" width="42" />
-  </a>
-</p>
-
----
-
-## 🛠️ Tech Stack
-
-### Backend & Web Development
-
-<p align="left">
-  <a href="https://www.php.net" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="PHP" width="40" height="40"/>
-  </a>
-  <a href="https://laravel.com/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/laravel/laravel-original.svg" alt="Laravel" width="40" height="40"/>
-  </a>
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="40" height="40"/>
-  </a>
-  <a href="https://vuejs.org/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vuejs/vuejs-original-wordmark.svg" alt="Vue.js" width="40" height="40"/>
-  </a>
-  <a href="https://react.dev/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" width="40" height="40"/>
-  </a>
-</p>
-
-### Frontend & UI
-
-<p align="left">
-  <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="HTML5" width="40" height="40"/>
-  </a>
-  <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="CSS3" width="40" height="40"/>
-  </a>
-  <a href="https://getbootstrap.com" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-original-wordmark.svg" alt="Bootstrap" width="40" height="40"/>
-  </a>
-  <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer">
-    <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="Tailwind CSS" width="40" height="40"/>
-  </a>
-</p>
-
-### Systems & Programming Languages
-
-<p align="left">
-  <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="C" width="40" height="40"/>
-  </a>
-  <a href="https://isocpp.org/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="C++" width="40" height="40"/>
-  </a>
-  <a href="https://www.java.com" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" width="40" height="40"/>
-  </a>
-  <a href="https://www.linux.org/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="Linux" width="40" height="40"/>
-  </a>
-  <a href="https://www.gnu.org/software/bash/" target="_blank" rel="noreferrer">
-    <img src="https://www.vectorlogo.zone/logos/gnu_bash/gnu_bash-icon.svg" alt="Bash" width="40" height="40"/>
-  </a>
-</p>
-
-### Mobile, Databases & Tools
-
-<p align="left">
-  <a href="https://developer.android.com" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original-wordmark.svg" alt="Android" width="40" height="40"/>
-  </a>
-  <a href="https://kotlinlang.org" target="_blank" rel="noreferrer">
-    <img src="https://www.vectorlogo.zone/logos/kotlinlang/kotlinlang-icon.svg" alt="Kotlin" width="40" height="40"/>
-  </a>
-  <a href="https://www.arduino.cc/" target="_blank" rel="noreferrer">
-    <img src="https://cdn.worldvectorlogo.com/logos/arduino-1.svg" alt="Arduino" width="40" height="40"/>
-  </a>
-  <a href="https://www.mysql.com/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="MySQL" width="40" height="40"/>
-  </a>
-  <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="MongoDB" width="40" height="40"/>
-  </a>
-  <a href="https://www.sqlite.org/" target="_blank" rel="noreferrer">
-    <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="SQLite" width="40" height="40"/>
-  </a>
-  <a href="https://git-scm.com/" target="_blank" rel="noreferrer">
-    <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="40" height="40"/>
-  </a>
-</p>
-
-### Design & Visualization
-
-<p align="left">
-  <a href="https://d3js.org/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/d3js/d3js-original.svg" alt="D3.js" width="40" height="40"/>
-  </a>
-  <a href="https://unity.com/" target="_blank" rel="noreferrer">
-    <img src="https://www.vectorlogo.zone/logos/unity3d/unity3d-icon.svg" alt="Unity" width="40" height="40"/>
-  </a>
-  <a href="https://www.figma.com/" target="_blank" rel="noreferrer">
-    <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="Figma" width="40" height="40"/>
-  </a>
-  <a href="https://www.adobe.com/products/photoshop.html" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-original.svg" alt="Photoshop" width="40" height="40"/>
-  </a>
-  <a href="https://www.adobe.com/products/illustrator.html" target="_blank" rel="noreferrer">
-    <img src="https://www.vectorlogo.zone/logos/adobe_illustrator/adobe_illustrator-icon.svg" alt="Illustrator" width="40" height="40"/>
-  </a>
-</p>
-
----
-
-## 📊 GitHub Stats
+<table width="100%">
+<tr>
+<td width="25%" align="center"><strong>64</strong><br /><sub>Repositories</sub></td>
+<td width="25%" align="center"><strong>25</strong><br /><sub>Stars</sub></td>
+<td width="25%" align="center"><strong>645</strong><br /><sub>Contributions</sub></td>
+<td width="25%" align="center"><strong>4</strong><br /><sub>Followers</sub></td>
+</tr>
+</table>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=nadermkhan&show_icons=true&locale=en&theme=default" alt="Nader Mahbub Khan GitHub stats" />
+<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=nadermkhan"><picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stats?username=nadermkhan&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F121413309%3Fu%3De0bb7ea663a02a4afae10e6b3d4e89b49c9c57bb%26v%3D4&v=recruiter-stats-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/stats?username=nadermkhan&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F121413309%3Fu%3De0bb7ea663a02a4afae10e6b3d4e89b49c9c57bb%26v%3D4&v=recruiter-stats-1&mode=dark" width="100%" alt="Nader Mahbub Khan GitHub proof metrics" />
+</picture></a>
 </p>
+
+<h2>Selected work</h2>
+
+<table width="100%">
+<tr>
+<td width="58%" valign="top">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/projects?username=nadermkhan&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F121413309%3Fu%3De0bb7ea663a02a4afae10e6b3d4e89b49c9c57bb%26v%3D4&repos=nadermkhan%2Fanastasia%2Cnadermkhan%2Fopendm&v=recruiter-projects-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/projects?username=nadermkhan&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F121413309%3Fu%3De0bb7ea663a02a4afae10e6b3d4e89b49c9c57bb%26v%3D4&repos=nadermkhan%2Fanastasia%2Cnadermkhan%2Fopendm&v=recruiter-projects-1&mode=dark" width="100%" alt="Nader Mahbub Khan selected projects" />
+</picture>
+</td>
+<td width="42%" valign="top">
+<h3><a href="https://github.com/nadermkhan/anastasia">anastasia</a></h3>
+<p>Anastasia is a state-of-the-art, high-throughput, bare-metal compiler ecosystem and adaptive execution runtime engineered from the ground up to elimin</p>
+<p><sub>C++ · ⭐ 3 · 🍴 0</sub></p>
+<p><a href="https://github.com/nadermkhan/anastasia">Read the repository →</a></p>
+</td>
+</tr>
+</table>
+
+<table width="100%">
+<tr>
+<td width="33%" valign="top"><h3><a href="https://github.com/nadermkhan/opendm">opendm</a></h3><p>IDM Influenced Lightweight and Most Efficient Download Manager for Windows and Linux.</p><p><sub>C++ · ⭐ 11</sub></p></td>
+</tr>
+</table>
+
+<h2>Technical toolkit</h2>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=nadermkhan&show_icons=true&locale=en&layout=compact&theme=default" alt="Top languages" />
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stack?username=nadermkhan&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F121413309%3Fu%3De0bb7ea663a02a4afae10e6b3d4e89b49c9c57bb%26v%3D4&v=recruiter-stack-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/stack?username=nadermkhan&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F121413309%3Fu%3De0bb7ea663a02a4afae10e6b3d4e89b49c9c57bb%26v%3D4&v=recruiter-stack-1&mode=dark" width="100%" alt="Nader Mahbub Khan technology stack" />
+</picture>
 </p>
 
----
+<table width="100%">
+<tr>
+<td width="20%" align="center"><strong>C++</strong><br /><sub>34% of public code</sub></td>
+<td width="20%" align="center"><strong>Java</strong><br /><sub>31% of public code</sub></td>
+<td width="20%" align="center"><strong>Rust</strong><br /><sub>20% of public code</sub></td>
+<td width="20%" align="center"><strong>PHP</strong><br /><sub>3% of public code</sub></td>
+<td width="20%" align="center"><strong>C</strong><br /><sub>2% of public code</sub></td>
+</tr>
+</table>
 
-## 🚀 What I Value
-
-- Clean and maintainable architecture
-- Strong naming conventions and readable code
-- Scalable backend systems
-- Practical problem-solving
-- Reliable API integrations
-- Performance-aware development
-- Long-term software maintainability
-
----
+<h2>Consistency signal</h2>
 
 <p align="center">
-  <strong>Thanks for visiting my profile.</strong>
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=nadermkhan&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F121413309%3Fu%3De0bb7ea663a02a4afae10e6b3d4e89b49c9c57bb%26v%3D4&v=recruiter-heatmap-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/heatmap?username=nadermkhan&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F121413309%3Fu%3De0bb7ea663a02a4afae10e6b3d4e89b49c9c57bb%26v%3D4&v=recruiter-heatmap-1&mode=dark" width="100%" alt="Nader Mahbub Khan contribution activity" />
+</picture>
 </p>
+
+<hr />
+
+<table width="100%">
+<tr>
+<td width="62%" valign="middle"><h2>Let’s talk about the next build</h2><p>Open to thoughtful teams, ambitious products, and useful engineering work.</p></td>
+<td width="38%" valign="middle" align="right"><a href="https://github.com/nadermkhan">GitHub</a></td>
+</tr>
+</table>
+
+<p align="center"><sub>Nader Mahbub Khan · recruiter-ready profile generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=nadermkhan">GitSkins</a></sub></p>
